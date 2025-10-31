@@ -1,0 +1,33 @@
+name: couteau_flutter
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.1.0
+  audioplayers: ^5.2.0
+  url_launcher: ^6.2.1
+  flutter_launcher_icons: ^0.14.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/foto_perfil.png"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/foto_perfil.png
+    - assets/joven.png
+    - assets/adulto.png
+    - assets/viejo.png
